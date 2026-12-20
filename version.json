@@ -1,10 +1,10 @@
 {
-    "latest_version": "3.1.8",
+    "latest_version": "3.2.5",
     "is_bug": false,
     "announcement": {
         "active": true,
         "title": "UPDATE IN",
-        "text": "A little delay ,a lot of stuff to check!",
-        "countdown": "1796680000"
+        "text": "Updated the UI again and some new things, next update coming Wednesday!",
+        "countdown": "1798056000"
     }
 }
